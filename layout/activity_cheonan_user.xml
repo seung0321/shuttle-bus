@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/fullscreenBackgroundColor"
+    android:theme="@style/ThemeOverlay.NaverMap.FullscreenContainer"
+    tools:context=".CheonanUser">
+
+    <!-- The primary full-screen view. This can be replaced with whatever view
+         is needed to present your content, e.g. VideoView, SurfaceView,
+         TextureView, etc. -->
+    <TextView
+        android:id="@+id/fullscreen_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:keepScreenOn="true"
+        android:textColor="?attr/fullscreenTextColor"
+        android:textSize="50sp"
+        android:textStyle="bold" />
+
+    <!-- This FrameLayout insets its children based on system windows using
+         android:fitsSystemWindows. -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="true">
+
+        <LinearLayout
+            android:id="@+id/fullscreen_content_controls"
+            style="@style/Widget.Theme.NaverMap.ButtonBar.Fullscreen"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            tools:ignore="UselessParent">
+
+            <LinearLayout
+                android:id="@+id/top_bar"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@color/black">
+
+                <!-- 가운데 영역 -->
+                <LinearLayout
+                    android:id="@+id/top_bar_center_item"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center">
+
+                    <!-- 텍스트 -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=" 선문대학교"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btn0"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:background="@drawable/gray"
+                android:gravity="left"
+                android:orientation="horizontal">
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=" 천안역 user 선택"
+                    android:textColor="#000000"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/Finish"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="90dp"
+                    android:text="운행 완료"
+                    android:textColor="@color/black"
+                    android:textSize="15dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/LogOut"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:text="로그아웃"
+                    android:textColor="@color/black"
+                    android:textSize="15dp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="60dp"
+                    android:layout_gravity="bottom|center">
+
+                    <Button
+                        android:id="@+id/User9"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:onClick="btnClick"
+                        android:text="user9"
+                        tools:layout_editor_absoluteX="29dp"
+                        tools:layout_editor_absoluteY="354dp" />
+
+                    <Button
+                        android:id="@+id/User10"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:layout_marginLeft="30dp"
+                        android:onClick="btnClick"
+                        android:text="user10"
+                        tools:layout_editor_absoluteX="218dp"
+                        tools:layout_editor_absoluteY="354dp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_gravity="bottom|center">
+
+                    <Button
+                        android:id="@+id/User11"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:onClick="btnClick"
+                        android:text="user11"
+                        tools:layout_editor_absoluteX="29dp"
+                        tools:layout_editor_absoluteY="354dp" />
+
+                    <Button
+                        android:id="@+id/User12"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:layout_marginLeft="30dp"
+                        android:onClick="btnClick"
+                        android:text="user12"
+                        tools:layout_editor_absoluteX="218dp"
+                        tools:layout_editor_absoluteY="354dp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_gravity="bottom|center">
+
+                    <Button
+                        android:id="@+id/User13"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:onClick="btnClick"
+                        android:text="user13"
+                        tools:layout_editor_absoluteX="29dp"
+                        tools:layout_editor_absoluteY="354dp" />
+
+                    <Button
+                        android:id="@+id/User14"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:layout_marginLeft="30dp"
+                        android:onClick="btnClick"
+                        android:text="user14"
+                        tools:layout_editor_absoluteX="218dp"
+                        tools:layout_editor_absoluteY="354dp" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_gravity="bottom|center">
+
+                    <Button
+                        android:id="@+id/User15"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:onClick="btnClick"
+                        android:text="user15"
+                        tools:layout_editor_absoluteX="29dp"
+                        tools:layout_editor_absoluteY="354dp" />
+
+                    <Button
+                        android:id="@+id/User16"
+                        android:layout_width="150dp"
+                        android:layout_height="60dp"
+                        android:layout_marginLeft="30dp"
+                        android:onClick="btnClick"
+                        android:text="user16"
+                        tools:layout_editor_absoluteX="218dp"
+                        tools:layout_editor_absoluteY="354dp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

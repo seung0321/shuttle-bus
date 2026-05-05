@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:id="@+id/fragment_container"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".BusActivity"
+    android:orientation="vertical"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnmark1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="천안역 ->" />
+
+        <Button
+            android:id="@+id/btnmark2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="하이렉스파 건너편 ->" />
+
+        <Button
+            android:id="@+id/btnmark3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="용암마을 ->" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnmark4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="선문대(아산) ->" />
+
+        <Button
+            android:id="@+id/btnmark5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="월봉청솔1단지 ->" />
+
+        <Button
+            android:id="@+id/btnmark6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="하이마트 ->" />
+    </LinearLayout>
+
+
+
+    <fragment
+        android:id="@+id/map"
+        android:name="com.naver.maps.map.MapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+
+
+</LinearLayout>

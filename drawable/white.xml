@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 버튼이 눌렸을 때의 상태 -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <!-- 버튼이 눌린 상태일 때의 배경색 -->
+            <solid android:color="#D3D3D3" />
+        </shape>
+    </item>
+    <!-- 기본 상태 -->
+    <item>
+        <shape android:shape="rectangle">
+            <!-- 버튼의 기본 배경색 -->
+            <solid android:color="#FFFFFF" />
+        </shape>
+    </item>
+</selector>

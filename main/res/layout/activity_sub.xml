@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SubActivity"
+    android:orientation="vertical">
+
+
+    <Button
+
+        android:id="@+id/Bline1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="천안역"
+        android:textSize="50dp" />
+    <Button
+
+        android:id="@+id/Bline2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="50dp"
+        android:text="아산역"
+        />
+
+    <Button
+
+        android:id="@+id/Bline3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="50dp"
+        android:text="천안 터미널"
+        />
+    <Button
+
+        android:id="@+id/Bline4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="50dp"
+        android:text="온양역/터미널"
+        />
+    <Button
+
+        android:id="@+id/Bline5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="50dp"
+        android:text="천안캠퍼스"
+        />
+
+</LinearLayout>

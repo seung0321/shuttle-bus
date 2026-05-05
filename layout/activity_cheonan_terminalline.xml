@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Cheonanline"
+    android:orientation="vertical"
+    xmlns:map="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnmark1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="종합운동장->" />
+
+        <Button
+            android:id="@+id/btnmark2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="그린빌아파트  ->" />
+
+        <Button
+            android:id="@+id/btnmark3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="한방병원건너->" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnmark4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="스타벅스(성정동) ->" />
+
+        <Button
+            android:id="@+id/btnmark5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="천안터미널 ->" />
+
+        <Button
+            android:id="@+id/btnmark6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="선문대 ->" />
+
+    </LinearLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        xmlns:map="http://schemas.android.com/apk/res-auto"
+        android:layout_height="match_parent"
+        tools:context=".MapsActivity"
+        xmlns:tools="http://schemas.android.com/tools">
+
+        <fragment
+            android:id="@+id/MapView"
+            android:name="com.naver.maps.map.MapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+</LinearLayout>
